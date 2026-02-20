@@ -1,0 +1,12 @@
+* User Info Page
+* * Artist/Track: Display:
+* * * Instead of picture:left, data:right, try. picture background with font-color adjusted text over
+* Generate Playlist based on a list of artists ( get artists by songs )
+*   * Top5 / Newest Releases / Provide number?
+* Shuffle existing Playlist
+*   * Just randomly 
+*   *   * provide random value to position and sort? 
+*   * Check against criterias and reshuffle if failed. Prevent deadloop! ( failamount or something )   ==> Make List of crieria-checks as possible input    || Criteria could be a value instead of a hard-no and total Criteria fail points could be used as fail-condition
+*   *   * eg. no 2 songs of same artist back to back. 
+*   *   * Check what data we have on songs, maybe genre/vocal-gender/tempo/etc. can be used aswell. 
+*   *   * Play around with shit! Keep various attempts,
